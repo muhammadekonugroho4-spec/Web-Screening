@@ -1,69 +1,69 @@
 {
-    "stempel_data": "2026-11-27 15:58:01",
+    "stempel_data": "2026-11-30 15:18:03",
     "versi": "v5.2",
     "keranjang": {
         "RUMUS 1": [
-            "NETV",
-            "PSDN",
-            "BMBL",
-            "OLIV",
-            "KKGI"
+            "ENRG",
+            "KRAS",
+            "ISAP",
+            "AEGS",
+            "DGNS"
         ],
         "RUMUS 2": [
-            "NASI",
-            "PWON",
-            "SPRE",
-            "RUNS",
-            "NSSS"
-        ],
-        "RUMUS 3": [
-            "NETV",
-            "PSDN",
-            "OLIV",
             "MANG",
-            "SOSS"
-        ],
-        "RUMUS 4": [
-            "NETV",
-            "PSDN",
             "BMBL",
-            "NASI",
-            "KKGI"
-        ],
-        "RUMUS 5": [
-            "MANG",
-            "NASI",
-            "CYBR",
-            "INTP",
+            "SPRE",
+            "KOBX",
             "ASGR"
         ],
-        "RUMUS 6": [
+        "RUMUS 3": [
+            "PART",
+            "ISAP",
+            "KRAS",
+            "AEGS",
+            "INDF"
+        ],
+        "RUMUS 4": [
+            "ENRG",
+            "PART",
             "DGNS",
-            "CEKA",
-            "RUNS",
-            "BINA",
-            "GPRA"
+            "ISAP",
+            "KRAS"
+        ],
+        "RUMUS 5": [
+            "PART",
+            "PWON",
+            "MANG",
+            "GGRM",
+            "NASI"
+        ],
+        "RUMUS 6": [
+            "HMSP",
+            "PEGE",
+            "MCOR",
+            "NRCA",
+            "LABS"
         ],
         "RUMUS 7": [
-            "NASI",
+            "PWON",
             "GOTO",
-            "BNBR",
-            "MDIA",
+            "BRMS",
+            "",
             ""
         ],
         "RUMUS 8": [
-            "NETV",
-            "PSDN",
-            "ALII",
-            "NASI",
-            "KKGI"
+            "ENRG",
+            "ISAP",
+            "MANG",
+            "KRAS",
+            "BMBL"
         ],
         "RUMUS 9": [
-            "BRPT",
-            "BBHI",
-            "JGLE",
-            "MINA",
-            "EMTK"
+            "CNMA",
+            "WEGE",
+            "VERN",
+            "GOLF",
+            "LEAD"
         ]
     }
 }
