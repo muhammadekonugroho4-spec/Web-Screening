@@ -1,69 +1,69 @@
 {
-    "stempel_data": "2026-11-30 15:18:03",
+    "stempel_data": "2026-11-30 15:58:01",
     "versi": "v5.2",
     "keranjang": {
         "RUMUS 1": [
+            "BUMI",
             "ENRG",
-            "KRAS",
+            "BBKP",
             "ISAP",
-            "AEGS",
-            "DGNS"
+            "KKGI"
         ],
         "RUMUS 2": [
             "MANG",
             "BMBL",
+            "ASGR",
             "SPRE",
-            "KOBX",
-            "ASGR"
+            "GULA"
         ],
         "RUMUS 3": [
-            "PART",
             "ISAP",
-            "KRAS",
+            "WMUU",
+            "AMRT",
             "AEGS",
-            "INDF"
+            "WIDI"
         ],
         "RUMUS 4": [
+            "BUMI",
             "ENRG",
-            "PART",
-            "DGNS",
-            "ISAP",
-            "KRAS"
+            "BBKP",
+            "MANG",
+            "ISAP"
         ],
         "RUMUS 5": [
-            "PART",
-            "PWON",
             "MANG",
+            "ASGR",
             "GGRM",
-            "NASI"
+            "WMUU",
+            "PWON"
         ],
         "RUMUS 6": [
-            "HMSP",
-            "PEGE",
-            "MCOR",
-            "NRCA",
+            "KKGI",
+            "ASGR",
+            "AYAM",
+            "NPGF",
             "LABS"
         ],
         "RUMUS 7": [
             "PWON",
             "GOTO",
-            "BRMS",
-            "",
+            "BRPT",
+            "BNBR",
             ""
         ],
         "RUMUS 8": [
+            "BUMI",
             "ENRG",
-            "ISAP",
+            "BBKP",
             "MANG",
-            "KRAS",
-            "BMBL"
+            "ISAP"
         ],
         "RUMUS 9": [
-            "CNMA",
+            "BRPT",
             "WEGE",
-            "VERN",
-            "GOLF",
-            "LEAD"
+            "ARKO",
+            "LEAD",
+            "ESTA"
         ]
     }
 }
