@@ -1,69 +1,69 @@
 {
-    "stempel_data": "2026-12-01 15:18:01",
+    "stempel_data": "2026-12-01 15:58:01",
     "versi": "v5.2",
     "keranjang": {
         "RUMUS 1": [
-            "BULL",
             "FUTR",
             "ADRO",
-            "SCMA",
-            "AEGS"
+            "BULL",
+            "AEGS",
+            "BRNA"
         ],
         "RUMUS 2": [
             "BMBL",
             "PLAN",
-            "CYBR",
-            "MANG",
-            "CDIA"
+            "CDIA",
+            "WGSH",
+            "MANG"
         ],
         "RUMUS 3": [
+            "BNBR",
+            "DOID",
             "ADRO",
             "APLN",
-            "WIDI",
-            "DOID",
-            "ISAP"
+            "GULA"
         ],
         "RUMUS 4": [
             "FUTR",
+            "BULL",
             "ADRO",
             "AEGS",
-            "BULL",
-            "SCMA"
+            "BRNA"
         ],
         "RUMUS 5": [
+            "BNBR",
+            "BIPI",
             "FUTR",
-            "RATU",
-            "KRAS",
             "GULA",
             "TEBE"
         ],
         "RUMUS 6": [
-            "ADRO",
+            "DEWA",
+            "BIPI",
             "BKSL",
             "APLN",
-            "SRTG",
-            "BJBR"
+            "LUCK"
         ],
         "RUMUS 7": [
-            "ADRO",
-            "BUVA",
-            "BRMS",
-            "",
-            ""
+            "BUMI",
+            "DEWA",
+            "BIPI",
+            "CUAN",
+            "BRPT"
         ],
         "RUMUS 8": [
             "FUTR",
-            "ADRO",
             "BULL",
-            "SCMA",
-            "AEGS"
+            "ADRO",
+            "GSMF",
+            "BAPI"
         ],
         "RUMUS 9": [
-            "GOLF",
-            "JAST",
-            "DIVA",
-            "PSAT",
-            "PGLI"
+            "BRPT",
+            "DSSA",
+            "MTEL",
+            "SGER",
+            "ADMR"
         ]
     }
 }
