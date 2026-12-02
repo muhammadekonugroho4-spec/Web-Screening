@@ -1,69 +1,69 @@
 {
-    "stempel_data": "2026-12-01 15:58:01",
+    "stempel_data": "2026-12-02 15:18:00",
     "versi": "v5.2",
     "keranjang": {
         "RUMUS 1": [
-            "FUTR",
-            "ADRO",
-            "BULL",
-            "AEGS",
-            "BRNA"
+            "BACH",
+            "PRDL",
+            "JELI",
+            "DGNS",
+            "SSMS"
         ],
         "RUMUS 2": [
-            "BMBL",
-            "PLAN",
-            "CDIA",
-            "WGSH",
-            "MANG"
+            "ADRO",
+            "AMMS",
+            "AEGS",
+            "UDNG",
+            "TAMU"
         ],
         "RUMUS 3": [
-            "BNBR",
-            "DOID",
-            "ADRO",
-            "APLN",
-            "GULA"
+            "INPS",
+            "BNLI",
+            "RCCC",
+            "DSNG",
+            "ASLC"
         ],
         "RUMUS 4": [
-            "FUTR",
-            "BULL",
-            "ADRO",
-            "AEGS",
-            "BRNA"
+            "BNBR",
+            "BACH",
+            "PRDL",
+            "JELI",
+            "MEDC"
         ],
         "RUMUS 5": [
             "BNBR",
-            "BIPI",
-            "FUTR",
-            "GULA",
-            "TEBE"
+            "BACH",
+            "SSMS",
+            "BDMN",
+            "RANS"
         ],
         "RUMUS 6": [
-            "DEWA",
-            "BIPI",
-            "BKSL",
-            "APLN",
-            "LUCK"
+            "PTBA",
+            "SSMS",
+            "BDMN",
+            "BJBR",
+            "CAKK"
         ],
         "RUMUS 7": [
-            "BUMI",
-            "DEWA",
-            "BIPI",
-            "CUAN",
-            "BRPT"
+            "AYAM",
+            "",
+            "",
+            "",
+            ""
         ],
         "RUMUS 8": [
-            "FUTR",
-            "BULL",
-            "ADRO",
-            "GSMF",
-            "BAPI"
+            "KOTA",
+            "BNBR",
+            "BACH",
+            "PRDL",
+            "JELI"
         ],
         "RUMUS 9": [
-            "BRPT",
-            "DSSA",
-            "MTEL",
-            "SGER",
-            "ADMR"
+            "MSJA",
+            "BTEK",
+            "WEGE",
+            "ELPI",
+            "RSGK"
         ]
     }
 }
