@@ -1,5 +1,5 @@
 {
-    "stempel_data": "2026-12-03 15:18:01",
+    "stempel_data": "2026-12-03 15:58:01",
     "versi": "v5.2",
     "keranjang": {
         "RUMUS 1": [
@@ -10,10 +10,10 @@
             "DGNS"
         ],
         "RUMUS 2": [
-            "TPIA",
             "UDNG",
             "AMMS",
             "AEGS",
+            "TPIA",
             "MNCN"
         ],
         "RUMUS 3": [
