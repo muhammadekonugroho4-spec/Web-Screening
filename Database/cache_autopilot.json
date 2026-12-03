@@ -1,5 +1,5 @@
 {
-    "stempel_data": "2026-12-02 15:50:52",
+    "stempel_data": "2026-12-03 15:18:01",
     "versi": "v5.2",
     "keranjang": {
         "RUMUS 1": [
@@ -7,42 +7,42 @@
             "PRDL",
             "JELI",
             "FPNI",
-            "HMSP"
+            "DGNS"
         ],
         "RUMUS 2": [
+            "TPIA",
             "UDNG",
             "AMMS",
             "AEGS",
-            "TPIA",
-            "FUTR"
+            "MNCN"
         ],
         "RUMUS 3": [
+            "DPUM",
             "FPNI",
             "INPS",
             "BNLI",
-            "DPUM",
             "RCCC"
         ],
         "RUMUS 4": [
+            "BNBR",
             "BACH",
             "PRDL",
             "JELI",
-            "MEDC",
-            "FPNI"
+            "MEDC"
         ],
         "RUMUS 5": [
+            "BNBR",
             "BACH",
             "JELI",
             "HMSP",
-            "SSMS",
-            "BDMN"
+            "SSMS"
         ],
         "RUMUS 6": [
             "HMSP",
+            "BLES",
             "SSMS",
             "PEGE",
-            "BDMN",
-            "SEMA"
+            "BDMN"
         ],
         "RUMUS 7": [
             "AYAM",
@@ -53,17 +53,17 @@
         ],
         "RUMUS 8": [
             "KOTA",
+            "BNBR",
             "BACH",
             "PRDL",
-            "JELI",
-            "MEDC"
+            "JELI"
         ],
         "RUMUS 9": [
-            "MDIA",
-            "SRSN",
             "MSJA",
-            "BTEK",
-            "BLTA"
+            "BLTA",
+            "WEGE",
+            "KBAG",
+            "ELPI"
         ]
     }
 }
