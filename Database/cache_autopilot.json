@@ -1,52 +1,52 @@
 {
-    "stempel_data": "2026-12-04 15:18:01",
+    "stempel_data": "2026-12-04 15:58:01",
     "versi": "v5.2",
     "keranjang": {
         "RUMUS 1": [
-            "EPMT",
             "FUTR",
             "POLA",
-            "RELF",
-            "LIVE"
+            "MKAP",
+            "MGRO",
+            "EPMT"
         ],
         "RUMUS 2": [
             "FUJI",
+            "CHEK",
             "BREN",
-            "AXIO",
-            "BCAP",
-            "WIRG"
+            "SGER",
+            "BMHS"
         ],
         "RUMUS 3": [
             "POLA",
-            "EPMT",
             "UNIQ",
-            "SULI",
-            "DUTI"
+            "HAIS",
+            "EPMT",
+            "JECC"
         ],
         "RUMUS 4": [
-            "EPMT",
             "FUTR",
             "POLA",
-            "RELF",
-            "LIVE"
+            "BLES",
+            "PLAN",
+            "MKAP"
         ],
         "RUMUS 5": [
             "FUTR",
             "POLA",
-            "DKHH",
+            "SUPA",
             "MANG",
-            "GGRM"
+            "SEMA"
         ],
         "RUMUS 6": [
             "MKAP",
-            "DUTI",
-            "BATR",
-            "NATO",
-            "MRAT"
+            "MGRO",
+            "HAIS",
+            "TCPI",
+            "BATR"
         ],
         "RUMUS 7": [
-            "",
-            "",
+            "CHEK",
+            "GOTO",
             "",
             "",
             ""
@@ -54,16 +54,16 @@
         "RUMUS 8": [
             "FUTR",
             "POLA",
-            "RELF",
-            "EPMT",
-            "LIVE"
+            "LABA",
+            "BLES",
+            "PLAN"
         ],
         "RUMUS 9": [
             "TGUK",
+            "GOTO",
             "PPRI",
-            "BSML",
-            "JAST",
-            "SULI"
+            "RSCH",
+            "ARCI"
         ]
     }
 }
