@@ -1,69 +1,69 @@
 {
-    "stempel_data": "2026-12-04 15:58:01",
+    "stempel_data": "2026-12-07 15:18:01",
     "versi": "v5.2",
     "keranjang": {
         "RUMUS 1": [
-            "FUTR",
-            "POLA",
-            "MKAP",
-            "MGRO",
-            "EPMT"
+            "TYRE",
+            "CFIN",
+            "PLAN",
+            "AEGS",
+            "ASPI"
         ],
         "RUMUS 2": [
-            "FUJI",
-            "CHEK",
-            "BREN",
-            "SGER",
-            "BMHS"
+            "OKAS",
+            "KBAG",
+            "MGRO",
+            "TOOL",
+            "HATM"
         ],
         "RUMUS 3": [
-            "POLA",
-            "UNIQ",
-            "HAIS",
-            "EPMT",
-            "JECC"
+            "DUTI",
+            "SOSS",
+            "",
+            "",
+            ""
         ],
         "RUMUS 4": [
-            "FUTR",
-            "POLA",
-            "BLES",
+            "TYRE",
+            "CFIN",
             "PLAN",
-            "MKAP"
+            "AEGS",
+            "RMKO"
         ],
         "RUMUS 5": [
             "FUTR",
+            "DKFT",
+            "HMSP",
             "POLA",
-            "SUPA",
-            "MANG",
-            "SEMA"
+            "AYAM"
         ],
         "RUMUS 6": [
-            "MKAP",
-            "MGRO",
-            "HAIS",
-            "TCPI",
-            "BATR"
+            "DUTI",
+            "BEKS",
+            "EMDE",
+            "SURE",
+            ""
         ],
         "RUMUS 7": [
-            "CHEK",
-            "GOTO",
+            "DUTI",
+            "",
             "",
             "",
             ""
         ],
         "RUMUS 8": [
-            "FUTR",
-            "POLA",
             "LABA",
-            "BLES",
+            "TYRE",
+            "BSBK",
+            "CFIN",
             "PLAN"
         ],
         "RUMUS 9": [
-            "TGUK",
-            "GOTO",
-            "PPRI",
-            "RSCH",
-            "ARCI"
+            "SHID",
+            "KBAG",
+            "GWSA",
+            "GOLF",
+            "HOKI"
         ]
     }
 }
