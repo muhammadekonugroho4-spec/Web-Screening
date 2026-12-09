@@ -1,69 +1,69 @@
 {
-    "stempel_data": "2026-12-09 15:18:01",
+    "stempel_data": "2026-12-09 15:58:00",
     "versi": "v5.2",
     "keranjang": {
         "RUMUS 1": [
+            "HMSP",
+            "VICO",
             "BEKS",
             "BPTR",
-            "BUDI",
-            "MGRO",
-            "HERO"
+            "MGRO"
         ],
         "RUMUS 2": [
             "HMSP",
-            "BNBA",
             "POLA",
             "PGAS",
-            "SUPA"
+            "SUPA",
+            "INDO"
         ],
         "RUMUS 3": [
-            "BEKS",
+            "VICO",
             "BUDI",
             "ARTA",
-            "",
+            "INCI",
             ""
         ],
         "RUMUS 4": [
-            "BEKS",
             "HMSP",
-            "MSIE",
-            "BPTR",
-            "BUDI"
+            "POLA",
+            "VICO",
+            "PCAR",
+            "MSIE"
         ],
         "RUMUS 5": [
             "HMSP",
-            "",
+            "POLA",
             "",
             "",
             ""
         ],
         "RUMUS 6": [
             "BPTR",
-            "BNBA",
             "MGRO",
-            "GRIA",
-            ""
+            "MTWI",
+            "PTPW",
+            "MAYA"
         ],
         "RUMUS 7": [
-            "HMSP",
-            "BPTR",
-            "POLA",
-            "PGAS",
-            "SUPA"
+            "SUPA",
+            "TBIG",
+            "",
+            "",
+            ""
         ],
         "RUMUS 8": [
-            "BEKS",
             "PART",
             "STRK",
+            "HMSP",
             "NASI",
-            "HMSP"
+            "POLA"
         ],
         "RUMUS 9": [
-            "PANS",
+            "ARKO",
             "KRYA",
-            "MASB",
-            "TLKM",
-            "DLTA"
+            "RSCH",
+            "GRPH",
+            "MASB"
         ]
     }
 }
