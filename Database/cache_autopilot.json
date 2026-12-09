@@ -1,69 +1,69 @@
 {
-    "stempel_data": "2026-12-07 15:58:01",
+    "stempel_data": "2026-12-09 15:18:01",
     "versi": "v5.2",
     "keranjang": {
         "RUMUS 1": [
-            "CFIN",
-            "BSBK",
-            "PLAN",
-            "AEGS",
-            "BAIK"
+            "BEKS",
+            "BPTR",
+            "BUDI",
+            "MGRO",
+            "HERO"
         ],
         "RUMUS 2": [
-            "OKAS",
-            "HERO",
-            "KBAG",
-            "MGRO",
-            "HGII"
+            "HMSP",
+            "BNBA",
+            "POLA",
+            "PGAS",
+            "SUPA"
         ],
         "RUMUS 3": [
-            "CFIN",
-            "DUTI",
-            "CSRA",
-            "SKRN",
+            "BEKS",
+            "BUDI",
+            "ARTA",
+            "",
             ""
         ],
         "RUMUS 4": [
-            "CFIN",
-            "BSBK",
-            "PLAN",
-            "AEGS",
-            "BAIK"
+            "BEKS",
+            "HMSP",
+            "MSIE",
+            "BPTR",
+            "BUDI"
         ],
         "RUMUS 5": [
-            "SUPA",
-            "FUTR",
-            "ARCI",
-            "DKFT",
-            "HMSP"
-        ],
-        "RUMUS 6": [
-            "RCCC",
-            "CSRA",
-            "BEKS",
-            "HERO",
-            "DUTI"
-        ],
-        "RUMUS 7": [
-            "SUPA",
+            "HMSP",
             "",
             "",
             "",
             ""
         ],
+        "RUMUS 6": [
+            "BPTR",
+            "BNBA",
+            "MGRO",
+            "GRIA",
+            ""
+        ],
+        "RUMUS 7": [
+            "HMSP",
+            "BPTR",
+            "POLA",
+            "PGAS",
+            "SUPA"
+        ],
         "RUMUS 8": [
-            "CFIN",
-            "LABA",
-            "BSBK",
-            "PLAN",
-            "AEGS"
+            "BEKS",
+            "PART",
+            "STRK",
+            "NASI",
+            "HMSP"
         ],
         "RUMUS 9": [
-            "KBAG",
-            "ARKO",
-            "GOLF",
-            "PUDP",
-            "TAPG"
+            "PANS",
+            "KRYA",
+            "MASB",
+            "TLKM",
+            "DLTA"
         ]
     }
 }
