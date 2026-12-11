@@ -1,69 +1,69 @@
 {
-    "stempel_data": "2026-12-09 15:58:00",
+    "stempel_data": "2026-12-11 15:18:01",
     "versi": "v5.2",
     "keranjang": {
         "RUMUS 1": [
-            "HMSP",
-            "VICO",
-            "BEKS",
-            "BPTR",
-            "MGRO"
-        ],
-        "RUMUS 2": [
-            "HMSP",
-            "POLA",
-            "PGAS",
-            "SUPA",
-            "INDO"
-        ],
-        "RUMUS 3": [
-            "VICO",
-            "BUDI",
-            "ARTA",
-            "INCI",
+            "CITA",
+            "GRIA",
+            "",
+            "",
             ""
         ],
-        "RUMUS 4": [
+        "RUMUS 2": [
+            "WIDI",
+            "KDTN",
+            "JSMR",
+            "BUDI",
+            "TBIG"
+        ],
+        "RUMUS 3": [
+            "CITA",
+            "GRIA",
+            "PLAN",
             "HMSP",
-            "POLA",
-            "VICO",
-            "PCAR",
-            "MSIE"
+            "PUDP"
+        ],
+        "RUMUS 4": [
+            "WIDI",
+            "CITA",
+            "GRIA",
+            "PLAN",
+            "ASPR"
         ],
         "RUMUS 5": [
             "HMSP",
-            "POLA",
+            "",
             "",
             "",
             ""
         ],
         "RUMUS 6": [
-            "BPTR",
-            "MGRO",
-            "MTWI",
-            "PTPW",
-            "MAYA"
+            "ASPR",
+            "BUDI",
+            "IKBI",
+            "PADI",
+            "SURE"
         ],
         "RUMUS 7": [
-            "SUPA",
-            "TBIG",
-            "",
-            "",
+            "ASPR",
+            "UNIQ",
+            "PADI",
+            "PACK",
             ""
         ],
         "RUMUS 8": [
-            "PART",
-            "STRK",
-            "HMSP",
-            "NASI",
-            "POLA"
+            "WIDI",
+            "TEBE",
+            "DOID",
+            "GRIA",
+            "FAST"
         ],
         "RUMUS 9": [
-            "ARKO",
-            "KRYA",
-            "RSCH",
-            "GRPH",
-            "MASB"
+            "PANS",
+            "PADI",
+            "CYBR",
+            "TRIS",
+            "PZZA"
         ]
     }
 }
