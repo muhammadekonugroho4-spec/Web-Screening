@@ -1,34 +1,34 @@
 {
-    "stempel_data": "2026-12-11 15:18:01",
+    "stempel_data": "2026-12-11 15:58:01",
     "versi": "v5.2",
     "keranjang": {
         "RUMUS 1": [
-            "CITA",
             "GRIA",
-            "",
-            "",
-            ""
+            "CLPI",
+            "ALKA",
+            "TRIM",
+            "CITA"
         ],
         "RUMUS 2": [
             "WIDI",
-            "KDTN",
+            "MGRO",
+            "INDO",
             "JSMR",
-            "BUDI",
             "TBIG"
         ],
         "RUMUS 3": [
-            "CITA",
             "GRIA",
             "PLAN",
-            "HMSP",
-            "PUDP"
+            "MEGA",
+            "PUDP",
+            "SATU"
         ],
         "RUMUS 4": [
             "WIDI",
-            "CITA",
             "GRIA",
             "PLAN",
-            "ASPR"
+            "ASPR",
+            "RUNS"
         ],
         "RUMUS 5": [
             "HMSP",
@@ -39,30 +39,30 @@
         ],
         "RUMUS 6": [
             "ASPR",
-            "BUDI",
+            "CLPI",
             "IKBI",
-            "PADI",
-            "SURE"
+            "MEGA",
+            "PUDP"
         ],
         "RUMUS 7": [
+            "CLPI",
+            "IKBI",
             "ASPR",
             "UNIQ",
-            "PADI",
-            "PACK",
-            ""
+            "TBIG"
         ],
         "RUMUS 8": [
             "WIDI",
-            "TEBE",
-            "DOID",
             "GRIA",
-            "FAST"
+            "JARR",
+            "PLAN",
+            "ASPR"
         ],
         "RUMUS 9": [
-            "PANS",
-            "PADI",
             "CYBR",
-            "TRIS",
+            "PADI",
+            "TCID",
+            "HOMI",
             "PZZA"
         ]
     }
