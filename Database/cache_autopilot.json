@@ -1,69 +1,69 @@
 {
-    "stempel_data": "2026-12-14 15:18:01",
+    "stempel_data": "2026-12-14 15:58:00",
     "versi": "v5.2",
     "keranjang": {
         "RUMUS 1": [
             "ASPR",
             "FUJI",
-            "ENZO",
-            "SNLK",
-            "NEST"
+            "ACES",
+            "PLAN",
+            "MINA"
         ],
         "RUMUS 2": [
             "BREN",
-            "TBIG",
-            "WEGE",
-            "",
-            ""
+            "INDO",
+            "TRIM",
+            "INPP",
+            "MAPA"
         ],
         "RUMUS 3": [
             "TLKM",
             "FUJI",
-            "PLAN",
             "ACES",
+            "PLAN",
             "NEST"
         ],
         "RUMUS 4": [
-            "ENZO",
             "ASPR",
             "FUJI",
+            "ACES",
             "PLAN",
-            "POLA"
+            "KDTN"
         ],
         "RUMUS 5": [
+            "ASPR",
             "FUJI",
             "POLA",
-            "HMSP",
-            "",
-            ""
+            "MINA",
+            "KDTN"
         ],
         "RUMUS 6": [
             "ACES",
-            "GULA",
-            "INCI",
-            "IKBI",
-            "BIPP"
+            "IOTF",
+            "AMAG",
+            "EAST",
+            "CHIP"
         ],
         "RUMUS 7": [
-            "INCI",
             "ACES",
             "TLKM",
-            "",
+            "TBIG",
+            "CHEK",
             ""
         ],
         "RUMUS 8": [
-            "ENZO",
             "ASPR",
             "FUJI",
+            "ACES",
             "PLAN",
-            "DOID"
+            "KDTN"
         ],
         "RUMUS 9": [
             "NEST",
-            "ADMF",
-            "SICO",
-            "BPII",
-            "PURI"
+            "BAJA",
+            "SNLK",
+            "IOTF",
+            "SICO"
         ]
     }
 }
