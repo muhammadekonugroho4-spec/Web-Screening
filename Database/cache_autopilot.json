@@ -1,69 +1,69 @@
 {
-    "stempel_data": "2026-12-11 15:58:01",
+    "stempel_data": "2026-12-14 15:18:01",
     "versi": "v5.2",
     "keranjang": {
         "RUMUS 1": [
-            "GRIA",
-            "CLPI",
-            "ALKA",
-            "TRIM",
-            "CITA"
+            "ASPR",
+            "FUJI",
+            "ENZO",
+            "SNLK",
+            "NEST"
         ],
         "RUMUS 2": [
-            "WIDI",
-            "MGRO",
-            "INDO",
-            "JSMR",
-            "TBIG"
+            "BREN",
+            "TBIG",
+            "WEGE",
+            "",
+            ""
         ],
         "RUMUS 3": [
-            "GRIA",
+            "TLKM",
+            "FUJI",
             "PLAN",
-            "MEGA",
-            "PUDP",
-            "SATU"
+            "ACES",
+            "NEST"
         ],
         "RUMUS 4": [
-            "WIDI",
-            "GRIA",
-            "PLAN",
+            "ENZO",
             "ASPR",
-            "RUNS"
+            "FUJI",
+            "PLAN",
+            "POLA"
         ],
         "RUMUS 5": [
+            "FUJI",
+            "POLA",
             "HMSP",
-            "",
-            "",
             "",
             ""
         ],
         "RUMUS 6": [
-            "ASPR",
-            "CLPI",
+            "ACES",
+            "GULA",
+            "INCI",
             "IKBI",
-            "MEGA",
-            "PUDP"
+            "BIPP"
         ],
         "RUMUS 7": [
-            "CLPI",
-            "IKBI",
-            "ASPR",
-            "UNIQ",
-            "TBIG"
+            "INCI",
+            "ACES",
+            "TLKM",
+            "",
+            ""
         ],
         "RUMUS 8": [
-            "WIDI",
-            "GRIA",
-            "JARR",
+            "ENZO",
+            "ASPR",
+            "FUJI",
             "PLAN",
-            "ASPR"
+            "DOID"
         ],
         "RUMUS 9": [
-            "CYBR",
-            "PADI",
-            "TCID",
-            "HOMI",
-            "PZZA"
+            "NEST",
+            "ADMF",
+            "SICO",
+            "BPII",
+            "PURI"
         ]
     }
 }
