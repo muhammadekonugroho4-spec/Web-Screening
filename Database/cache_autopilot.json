@@ -1,69 +1,69 @@
 {
-    "stempel_data": "2026-12-14 15:58:00",
+    "stempel_data": "2026-12-15 15:18:01",
     "versi": "v5.2",
     "keranjang": {
         "RUMUS 1": [
             "ASPR",
-            "FUJI",
-            "ACES",
-            "PLAN",
-            "MINA"
+            "GULA",
+            "KRYA",
+            "OBMD",
+            "IKBI"
         ],
         "RUMUS 2": [
-            "BREN",
+            "SUPA",
             "INDO",
-            "TRIM",
-            "INPP",
-            "MAPA"
+            "JSMR",
+            "SKRN",
+            "LPGI"
         ],
         "RUMUS 3": [
-            "TLKM",
-            "FUJI",
-            "ACES",
-            "PLAN",
-            "NEST"
+            "BSBK",
+            "MKAP",
+            "",
+            "",
+            ""
         ],
         "RUMUS 4": [
             "ASPR",
-            "FUJI",
-            "ACES",
-            "PLAN",
-            "KDTN"
+            "GULA",
+            "KRYA",
+            "OKAS",
+            "BSBK"
         ],
         "RUMUS 5": [
             "ASPR",
-            "FUJI",
-            "POLA",
-            "MINA",
-            "KDTN"
+            "GULA",
+            "RATU",
+            "MKAP",
+            "ACES"
         ],
         "RUMUS 6": [
-            "ACES",
-            "IOTF",
-            "AMAG",
-            "EAST",
-            "CHIP"
+            "GULA",
+            "KRYA",
+            "OKAS",
+            "RATU",
+            "KLIN"
         ],
         "RUMUS 7": [
-            "ACES",
-            "TLKM",
-            "TBIG",
-            "CHEK",
-            ""
+            "GULA",
+            "KRYA",
+            "OKAS",
+            "RATU",
+            "MKAP"
         ],
         "RUMUS 8": [
             "ASPR",
-            "FUJI",
-            "ACES",
-            "PLAN",
-            "KDTN"
+            "GULA",
+            "KRYA",
+            "TFAS",
+            "OKAS"
         ],
         "RUMUS 9": [
-            "NEST",
-            "BAJA",
-            "SNLK",
-            "IOTF",
-            "SICO"
+            "SAPX",
+            "FILM",
+            "MGLV",
+            "PACK",
+            "NICL"
         ]
     }
 }
