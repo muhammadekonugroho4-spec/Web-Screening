@@ -1,24 +1,24 @@
 {
-    "stempel_data": "2026-12-15 15:18:01",
+    "stempel_data": "2026-12-15 15:58:02",
     "versi": "v5.2",
     "keranjang": {
         "RUMUS 1": [
             "ASPR",
             "GULA",
+            "RATU",
             "KRYA",
-            "OBMD",
-            "IKBI"
+            "ANDI"
         ],
         "RUMUS 2": [
-            "SUPA",
+            "IATA",
             "INDO",
+            "ACES",
             "JSMR",
-            "SKRN",
-            "LPGI"
+            "TRIM"
         ],
         "RUMUS 3": [
-            "BSBK",
             "MKAP",
+            "BIKE",
             "",
             "",
             ""
@@ -26,44 +26,44 @@
         "RUMUS 4": [
             "ASPR",
             "GULA",
+            "RATU",
             "KRYA",
-            "OKAS",
-            "BSBK"
+            "GPRA"
         ],
         "RUMUS 5": [
             "ASPR",
             "GULA",
-            "RATU",
-            "MKAP",
-            "ACES"
+            "IATA",
+            "GPRA",
+            "RATU"
         ],
         "RUMUS 6": [
+            "IATA",
             "GULA",
-            "KRYA",
-            "OKAS",
             "RATU",
-            "KLIN"
+            "KRYA",
+            "LOPI"
         ],
         "RUMUS 7": [
+            "IATA",
+            "GPRA",
             "GULA",
-            "KRYA",
-            "OKAS",
             "RATU",
-            "MKAP"
+            "KRYA"
         ],
         "RUMUS 8": [
             "ASPR",
+            "IATA",
+            "GPRA",
             "GULA",
-            "KRYA",
-            "TFAS",
-            "OKAS"
+            "PCAR"
         ],
         "RUMUS 9": [
+            "BSBK",
             "SAPX",
-            "FILM",
-            "MGLV",
             "PACK",
-            "NICL"
+            "FILM",
+            "EMAS"
         ]
     }
 }
