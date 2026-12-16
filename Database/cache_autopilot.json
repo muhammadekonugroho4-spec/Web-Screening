@@ -1,5 +1,5 @@
 {
-    "stempel_data": "2026-12-16 15:18:01",
+    "stempel_data": "2026-12-16 15:58:01",
     "versi": "v5.2",
     "keranjang": {
         "RUMUS 1": [
@@ -10,60 +10,60 @@
             "FILM"
         ],
         "RUMUS 2": [
-            "MINA",
-            "KRYA",
+            "GPRA",
+            "TRIM",
             "EURO",
-            "MNCN",
-            "EMAS"
+            "PCAR",
+            "IKBI"
         ],
         "RUMUS 3": [
             "DEWI",
             "ACST",
-            "NETV",
             "OMRE",
-            "STTP"
+            "STTP",
+            ""
         ],
         "RUMUS 4": [
+            "IATA",
             "ASPR",
             "DEWI",
             "RATU",
-            "IATA",
-            "MINA"
+            "GPRA"
         ],
         "RUMUS 5": [
             "ASPR",
             "RATU",
             "IATA",
             "MINA",
-            "FILM"
+            "GPRA"
         ],
         "RUMUS 6": [
+            "ASPR",
             "RATU",
+            "TRIM",
             "STTP",
-            "",
-            "",
             ""
         ],
         "RUMUS 7": [
+            "ASPR",
             "RATU",
+            "GPRA",
             "MINA",
-            "INDO",
-            "SUPA",
-            "RDTX"
+            "UNIQ"
         ],
         "RUMUS 8": [
             "ASPR",
             "DEWI",
             "RATU",
-            "HERO",
-            "IATA"
+            "MINA",
+            "LOPI"
         ],
         "RUMUS 9": [
-            "MERK",
             "MGLV",
             "EURO",
-            "SGRO",
-            "AMAG"
+            "MERK",
+            "KETR",
+            "PADI"
         ]
     }
 }
