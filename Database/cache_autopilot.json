@@ -1,69 +1,69 @@
 {
-    "stempel_data": "2026-12-15 15:58:02",
+    "stempel_data": "2026-12-16 15:18:01",
     "versi": "v5.2",
     "keranjang": {
         "RUMUS 1": [
             "ASPR",
-            "GULA",
+            "DEWI",
             "RATU",
-            "KRYA",
-            "ANDI"
+            "IATA",
+            "FILM"
         ],
         "RUMUS 2": [
-            "IATA",
-            "INDO",
-            "ACES",
-            "JSMR",
-            "TRIM"
+            "MINA",
+            "KRYA",
+            "EURO",
+            "MNCN",
+            "EMAS"
         ],
         "RUMUS 3": [
-            "MKAP",
-            "BIKE",
+            "DEWI",
+            "ACST",
+            "NETV",
+            "OMRE",
+            "STTP"
+        ],
+        "RUMUS 4": [
+            "ASPR",
+            "DEWI",
+            "RATU",
+            "IATA",
+            "MINA"
+        ],
+        "RUMUS 5": [
+            "ASPR",
+            "RATU",
+            "IATA",
+            "MINA",
+            "FILM"
+        ],
+        "RUMUS 6": [
+            "RATU",
+            "STTP",
             "",
             "",
             ""
         ],
-        "RUMUS 4": [
-            "ASPR",
-            "GULA",
-            "RATU",
-            "KRYA",
-            "GPRA"
-        ],
-        "RUMUS 5": [
-            "ASPR",
-            "GULA",
-            "IATA",
-            "GPRA",
-            "RATU"
-        ],
-        "RUMUS 6": [
-            "IATA",
-            "GULA",
-            "RATU",
-            "KRYA",
-            "LOPI"
-        ],
         "RUMUS 7": [
-            "IATA",
-            "GPRA",
-            "GULA",
             "RATU",
-            "KRYA"
+            "MINA",
+            "INDO",
+            "SUPA",
+            "RDTX"
         ],
         "RUMUS 8": [
             "ASPR",
-            "IATA",
-            "GPRA",
-            "GULA",
-            "PCAR"
+            "DEWI",
+            "RATU",
+            "HERO",
+            "IATA"
         ],
         "RUMUS 9": [
-            "BSBK",
-            "SAPX",
-            "PACK",
-            "FILM",
-            "EMAS"
+            "MERK",
+            "MGLV",
+            "EURO",
+            "SGRO",
+            "AMAG"
         ]
     }
 }
