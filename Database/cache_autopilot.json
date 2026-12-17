@@ -1,69 +1,69 @@
 {
-    "stempel_data": "2026-12-16 15:58:01",
+    "stempel_data": "2026-12-17 15:18:01",
     "versi": "v5.2",
     "keranjang": {
         "RUMUS 1": [
-            "ASPR",
-            "DEWI",
-            "RATU",
-            "IATA",
-            "FILM"
+            "FILM",
+            "MAXI",
+            "LPIN",
+            "ASLC",
+            "RLCO"
         ],
         "RUMUS 2": [
-            "GPRA",
-            "TRIM",
-            "EURO",
-            "PCAR",
-            "IKBI"
+            "PRAY",
+            "SUPA",
+            "BINA",
+            "DEWI",
+            "IDEA"
         ],
         "RUMUS 3": [
-            "DEWI",
-            "ACST",
-            "OMRE",
-            "STTP",
-            ""
+            "LPIN",
+            "ASLC",
+            "ACES",
+            "TOSK",
+            "BUDI"
         ],
         "RUMUS 4": [
-            "IATA",
-            "ASPR",
-            "DEWI",
-            "RATU",
-            "GPRA"
+            "FILM",
+            "LPIN",
+            "INDO",
+            "ASLC",
+            "RATU"
         ],
         "RUMUS 5": [
-            "ASPR",
+            "FILM",
             "RATU",
             "IATA",
-            "MINA",
-            "GPRA"
+            "DEWI",
+            "EMAS"
         ],
         "RUMUS 6": [
-            "ASPR",
+            "INDO",
             "RATU",
-            "TRIM",
-            "STTP",
-            ""
+            "KBAG",
+            "BINA",
+            "PRAY"
         ],
         "RUMUS 7": [
-            "ASPR",
+            "INDO",
             "RATU",
-            "GPRA",
-            "MINA",
-            "UNIQ"
+            "SUPA",
+            "RDTX",
+            ""
         ],
         "RUMUS 8": [
-            "ASPR",
-            "DEWI",
-            "RATU",
-            "MINA",
-            "LOPI"
+            "FILM",
+            "DOID",
+            "LPIN",
+            "INDO",
+            "ASLC"
         ],
         "RUMUS 9": [
-            "MGLV",
-            "EURO",
-            "MERK",
-            "KETR",
-            "PADI"
+            "DAYA",
+            "RLCO",
+            "CYBR",
+            "KPIG",
+            "CSMI"
         ]
     }
 }
