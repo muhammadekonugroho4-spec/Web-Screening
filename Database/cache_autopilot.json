@@ -1,69 +1,69 @@
 {
-    "stempel_data": "2026-12-17 15:18:01",
+    "stempel_data": "2026-12-17 15:58:01",
     "versi": "v5.2",
     "keranjang": {
         "RUMUS 1": [
             "FILM",
-            "MAXI",
             "LPIN",
+            "MTMH",
             "ASLC",
-            "RLCO"
+            "MAXI"
         ],
         "RUMUS 2": [
-            "PRAY",
             "SUPA",
+            "IDEA",
+            "TRIM",
             "BINA",
-            "DEWI",
-            "IDEA"
+            "ANDI"
         ],
         "RUMUS 3": [
             "LPIN",
             "ASLC",
-            "ACES",
-            "TOSK",
-            "BUDI"
+            "SATU",
+            "",
+            ""
         ],
         "RUMUS 4": [
-            "FILM",
             "LPIN",
-            "INDO",
-            "ASLC",
+            "FILM",
+            "MTMH",
+            "IATA",
             "RATU"
         ],
         "RUMUS 5": [
             "FILM",
-            "RATU",
             "IATA",
-            "DEWI",
-            "EMAS"
+            "RATU",
+            "MARK",
+            "DEWI"
         ],
         "RUMUS 6": [
             "INDO",
-            "RATU",
+            "TBIG",
             "KBAG",
-            "BINA",
-            "PRAY"
+            "TRIM",
+            "GEMS"
         ],
         "RUMUS 7": [
+            "IATA",
             "INDO",
-            "RATU",
-            "SUPA",
-            "RDTX",
-            ""
+            "MBMA",
+            "CYBR",
+            "GULA"
         ],
         "RUMUS 8": [
             "FILM",
-            "DOID",
             "LPIN",
-            "INDO",
-            "ASLC"
+            "IATA",
+            "MTMH",
+            "INDO"
         ],
         "RUMUS 9": [
+            "KBAG",
+            "TRJA",
             "DAYA",
-            "RLCO",
-            "CYBR",
-            "KPIG",
-            "CSMI"
+            "MERK",
+            "SGRO"
         ]
     }
 }
