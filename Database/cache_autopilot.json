@@ -1,69 +1,69 @@
 {
-    "stempel_data": "2026-12-17 15:58:01",
+    "stempel_data": "2026-12-18 15:18:01",
     "versi": "v5.2",
     "keranjang": {
         "RUMUS 1": [
-            "FILM",
-            "LPIN",
-            "MTMH",
-            "ASLC",
-            "MAXI"
+            "GOLD",
+            "RATU",
+            "RAJA",
+            "MINA",
+            "BMSR"
         ],
         "RUMUS 2": [
-            "SUPA",
-            "IDEA",
-            "TRIM",
+            "KKGI",
             "BINA",
-            "ANDI"
+            "MARK",
+            "CASH",
+            "SOSS"
         ],
         "RUMUS 3": [
-            "LPIN",
-            "ASLC",
-            "SATU",
-            "",
-            ""
+            "GOLD",
+            "RATU",
+            "RAJA",
+            "BDKR",
+            "MGLV"
         ],
         "RUMUS 4": [
-            "LPIN",
-            "FILM",
-            "MTMH",
-            "IATA",
-            "RATU"
+            "GOLD",
+            "RATU",
+            "RAJA",
+            "MINA",
+            "ACES"
         ],
         "RUMUS 5": [
-            "FILM",
-            "IATA",
-            "RATU",
-            "MARK",
-            "DEWI"
+            "MINA",
+            "ACES",
+            "GULA",
+            "SRTG",
+            "MGLV"
         ],
         "RUMUS 6": [
-            "INDO",
-            "TBIG",
-            "KBAG",
-            "TRIM",
-            "GEMS"
+            "ACES",
+            "GULA",
+            "IMAS",
+            "DGNS",
+            "ESTA"
         ],
         "RUMUS 7": [
-            "IATA",
-            "INDO",
-            "MBMA",
-            "CYBR",
-            "GULA"
+            "TLKM",
+            "ACES",
+            "GULA",
+            "KKGI",
+            "DEWI"
         ],
         "RUMUS 8": [
-            "FILM",
-            "LPIN",
-            "IATA",
-            "MTMH",
-            "INDO"
+            "GOLD",
+            "RATU",
+            "RAJA",
+            "MINA",
+            "ACES"
         ],
         "RUMUS 9": [
-            "KBAG",
-            "TRJA",
-            "DAYA",
-            "MERK",
-            "SGRO"
+            "RALS",
+            "IPCC",
+            "ADMG",
+            "BPTR",
+            "PPGL"
         ]
     }
 }
