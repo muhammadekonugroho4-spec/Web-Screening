@@ -1,69 +1,69 @@
 {
-    "stempel_data": "2026-12-18 15:18:01",
+    "stempel_data": "2026-12-18 15:58:01",
     "versi": "v5.2",
     "keranjang": {
         "RUMUS 1": [
-            "GOLD",
-            "RATU",
             "RAJA",
-            "MINA",
-            "BMSR"
+            "RATU",
+            "TBIG",
+            "LPIN",
+            "VICI"
         ],
         "RUMUS 2": [
             "KKGI",
+            "POLA",
+            "TBIG",
             "BINA",
-            "MARK",
-            "CASH",
             "SOSS"
         ],
         "RUMUS 3": [
-            "GOLD",
             "RATU",
-            "RAJA",
-            "BDKR",
-            "MGLV"
+            "IMPC",
+            "VICI",
+            "MGLV",
+            "MKAP"
         ],
         "RUMUS 4": [
-            "GOLD",
             "RATU",
-            "RAJA",
-            "MINA",
-            "ACES"
+            "INDO",
+            "GULA",
+            "GTRA",
+            "KKGI"
         ],
         "RUMUS 5": [
-            "MINA",
-            "ACES",
             "GULA",
+            "IMPC",
             "SRTG",
-            "MGLV"
+            "ACES",
+            "PWON"
         ],
         "RUMUS 6": [
-            "ACES",
+            "KKGI",
+            "LPIN",
+            "INDO",
             "GULA",
-            "IMAS",
-            "DGNS",
-            "ESTA"
+            "TBIG"
         ],
         "RUMUS 7": [
-            "TLKM",
-            "ACES",
-            "GULA",
             "KKGI",
-            "DEWI"
+            "LPIN",
+            "INDO",
+            "GULA",
+            "POLA"
         ],
         "RUMUS 8": [
-            "GOLD",
             "RATU",
-            "RAJA",
-            "MINA",
-            "ACES"
+            "KKGI",
+            "LPIN",
+            "VICI",
+            "MINA"
         ],
         "RUMUS 9": [
+            "KBAG",
+            "PPGL",
+            "CTRA",
             "RALS",
-            "IPCC",
-            "ADMG",
-            "BPTR",
-            "PPGL"
+            "TAPG"
         ]
     }
 }
