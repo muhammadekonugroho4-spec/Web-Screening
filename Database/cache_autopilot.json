@@ -1,69 +1,69 @@
 {
-    "stempel_data": "2026-12-18 15:58:01",
+    "stempel_data": "2026-12-21 15:18:02",
     "versi": "v5.2",
     "keranjang": {
         "RUMUS 1": [
-            "RAJA",
             "RATU",
-            "TBIG",
+            "ACES",
             "LPIN",
-            "VICI"
+            "VICI",
+            "BMSR"
         ],
         "RUMUS 2": [
-            "KKGI",
             "POLA",
-            "TBIG",
-            "BINA",
-            "SOSS"
+            "KKGI",
+            "EXCL",
+            "MARK",
+            "ABMM"
         ],
         "RUMUS 3": [
             "RATU",
-            "IMPC",
+            "PWON",
             "VICI",
             "MGLV",
             "MKAP"
         ],
         "RUMUS 4": [
+            "TLKM",
+            "AMMN",
             "RATU",
-            "INDO",
-            "GULA",
-            "GTRA",
-            "KKGI"
+            "ACES",
+            "INDO"
         ],
         "RUMUS 5": [
-            "GULA",
-            "IMPC",
-            "SRTG",
             "ACES",
-            "PWON"
+            "PWON",
+            "SRTG",
+            "GULA",
+            "KLBF"
         ],
         "RUMUS 6": [
-            "KKGI",
-            "LPIN",
+            "TLKM",
+            "AMMN",
             "INDO",
-            "GULA",
-            "TBIG"
+            "KKGI",
+            "LPIN"
         ],
         "RUMUS 7": [
-            "KKGI",
             "LPIN",
+            "TLKM",
             "INDO",
-            "GULA",
-            "POLA"
+            "POLA",
+            "CHEK"
         ],
         "RUMUS 8": [
             "RATU",
             "KKGI",
             "LPIN",
-            "VICI",
-            "MINA"
+            "MINA",
+            "TLKM"
         ],
         "RUMUS 9": [
             "KBAG",
+            "SAPX",
+            "ZONE",
             "PPGL",
-            "CTRA",
-            "RALS",
-            "TAPG"
+            "BCIP"
         ]
     }
 }
