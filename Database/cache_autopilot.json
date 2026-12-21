@@ -1,5 +1,5 @@
 {
-    "stempel_data": "2026-12-21 15:18:02",
+    "stempel_data": "2026-12-21 15:58:03",
     "versi": "v5.2",
     "keranjang": {
         "RUMUS 1": [
@@ -10,8 +10,8 @@
             "BMSR"
         ],
         "RUMUS 2": [
-            "POLA",
             "KKGI",
+            "POLA",
             "EXCL",
             "MARK",
             "ABMM"
@@ -21,7 +21,7 @@
             "PWON",
             "VICI",
             "MGLV",
-            "MKAP"
+            "BDKR"
         ],
         "RUMUS 4": [
             "TLKM",
@@ -40,16 +40,16 @@
         "RUMUS 6": [
             "TLKM",
             "AMMN",
-            "INDO",
             "KKGI",
-            "LPIN"
+            "LPIN",
+            "INDO"
         ],
         "RUMUS 7": [
-            "LPIN",
             "TLKM",
             "INDO",
             "POLA",
-            "CHEK"
+            "LPIN",
+            "SUPA"
         ],
         "RUMUS 8": [
             "RATU",
@@ -60,10 +60,10 @@
         ],
         "RUMUS 9": [
             "KBAG",
-            "SAPX",
-            "ZONE",
             "PPGL",
-            "BCIP"
+            "EMTK",
+            "NICL",
+            "SAPX"
         ]
     }
 }
