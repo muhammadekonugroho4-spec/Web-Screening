@@ -1,54 +1,54 @@
 {
-    "stempel_data": "2026-12-22 15:18:04",
+    "stempel_data": "2026-12-22 15:58:01",
     "versi": "v5.2",
     "keranjang": {
         "RUMUS 1": [
             "RATU",
+            "VICI",
             "BDKR",
-            "AYLS",
-            "INPC",
-            "ECII"
+            "ECII",
+            "AYLS"
         ],
         "RUMUS 2": [
             "KPIG",
             "IDEA",
+            "BMRI",
             "KKGI",
-            "LPIN",
-            "PWON"
+            "OLIV"
         ],
         "RUMUS 3": [
+            "BUDI",
             "AYLS",
-            "BSSR",
             "TAMA",
             "DUTI",
             ""
         ],
         "RUMUS 4": [
             "RATU",
+            "VICI",
             "BDKR",
             "ECII",
-            "JAYA",
-            "GTRA"
+            "BUDI"
         ],
         "RUMUS 5": [
+            "GULA",
             "IDEA",
             "SRTG",
-            "",
-            "",
+            "TAPG",
             ""
         ],
         "RUMUS 6": [
-            "ASPR",
             "NICK",
             "JAYA",
-            "SKRN",
-            "JKON"
+            "RDTX",
+            "INDR",
+            "ALII"
         ],
         "RUMUS 7": [
             "LABS",
-            "",
-            "",
-            "",
+            "RDTX",
+            "KOTA",
+            "GOTO",
             ""
         ],
         "RUMUS 8": [
@@ -56,14 +56,14 @@
             "RATU",
             "BDKR",
             "ECII",
-            "NICK"
+            "VICI"
         ],
         "RUMUS 9": [
-            "BPII",
-            "UNIC",
-            "RALS",
-            "ELPI",
-            "SURI"
+            "SHID",
+            "CNMA",
+            "ARTO",
+            "CBDK",
+            "RDTX"
         ]
     }
 }
