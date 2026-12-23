@@ -1,69 +1,69 @@
 {
-    "stempel_data": "2026-12-23 15:18:01",
+    "stempel_data": "2026-12-23 15:58:00",
     "versi": "v5.2",
     "keranjang": {
         "RUMUS 1": [
             "RATU",
-            "VAST",
-            "TRUK",
-            "PKPK",
-            "KEJU"
+            "IDEA",
+            "WGSH",
+            "INPP",
+            "PTSP"
         ],
         "RUMUS 2": [
             "IDEA",
-            "TRUK",
+            "TPIA",
             "LABS",
-            "ECII",
-            "GTBO"
+            "GTBO",
+            "TRUK"
         ],
         "RUMUS 3": [
-            "VAST",
+            "WGSH",
+            "INPP",
+            "WIIM",
             "PKPK",
-            "ACST",
-            "KEJU",
-            "ABMM"
+            "KEJU"
         ],
         "RUMUS 4": [
             "RATU",
-            "POLA",
             "IDEA",
-            "ECII",
-            "KEJU"
+            "WGSH",
+            "INPP",
+            "PTSP"
         ],
         "RUMUS 5": [
             "IDEA",
             "POLA",
-            "TRUK",
             "MARK",
-            "PKPK"
+            "PKPK",
+            "TRUK"
         ],
         "RUMUS 6": [
             "RATU",
-            "TOWR",
+            "INPP",
             "KEJU",
-            "CMNP",
-            "EMDE"
+            "SMSM",
+            "CMNP"
         ],
         "RUMUS 7": [
             "RATU",
             "ACST",
             "LABS",
-            "SUPA",
-            "CHIP"
+            "GOTO",
+            "BRPT"
         ],
         "RUMUS 8": [
-            "POLA",
+            "PTRO",
             "RATU",
             "IDEA",
-            "PTRO",
-            "VAST"
+            "WGSH",
+            "INPP"
         ],
         "RUMUS 9": [
-            "PADI",
             "NEST",
-            "ADMF",
-            "JAYA",
-            "PYFA"
+            "PYFA",
+            "UNSP",
+            "CARS",
+            "TPMA"
         ]
     }
 }
