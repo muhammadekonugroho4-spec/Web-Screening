@@ -1,69 +1,69 @@
 {
-    "stempel_data": "2026-12-22 15:58:01",
+    "stempel_data": "2026-12-23 15:18:01",
     "versi": "v5.2",
     "keranjang": {
         "RUMUS 1": [
             "RATU",
-            "VICI",
-            "BDKR",
-            "ECII",
-            "AYLS"
+            "VAST",
+            "TRUK",
+            "PKPK",
+            "KEJU"
         ],
         "RUMUS 2": [
-            "KPIG",
             "IDEA",
-            "BMRI",
-            "KKGI",
-            "OLIV"
+            "TRUK",
+            "LABS",
+            "ECII",
+            "GTBO"
         ],
         "RUMUS 3": [
-            "BUDI",
-            "AYLS",
-            "TAMA",
-            "DUTI",
-            ""
+            "VAST",
+            "PKPK",
+            "ACST",
+            "KEJU",
+            "ABMM"
         ],
         "RUMUS 4": [
             "RATU",
-            "VICI",
-            "BDKR",
+            "POLA",
+            "IDEA",
             "ECII",
-            "BUDI"
+            "KEJU"
         ],
         "RUMUS 5": [
-            "GULA",
             "IDEA",
-            "SRTG",
-            "TAPG",
-            ""
+            "POLA",
+            "TRUK",
+            "MARK",
+            "PKPK"
         ],
         "RUMUS 6": [
-            "NICK",
-            "JAYA",
-            "RDTX",
-            "INDR",
-            "ALII"
+            "RATU",
+            "TOWR",
+            "KEJU",
+            "CMNP",
+            "EMDE"
         ],
         "RUMUS 7": [
+            "RATU",
+            "ACST",
             "LABS",
-            "RDTX",
-            "KOTA",
-            "GOTO",
-            ""
+            "SUPA",
+            "CHIP"
         ],
         "RUMUS 8": [
-            "ASPR",
+            "POLA",
             "RATU",
-            "BDKR",
-            "ECII",
-            "VICI"
+            "IDEA",
+            "PTRO",
+            "VAST"
         ],
         "RUMUS 9": [
-            "SHID",
-            "CNMA",
-            "ARTO",
-            "CBDK",
-            "RDTX"
+            "PADI",
+            "NEST",
+            "ADMF",
+            "JAYA",
+            "PYFA"
         ]
     }
 }
