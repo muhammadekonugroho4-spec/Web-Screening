@@ -1,5 +1,5 @@
 {
-    "stempel_data": "2026-12-24 15:18:01",
+    "stempel_data": "2026-12-24 15:58:01",
     "versi": "v5.2",
     "keranjang": {
         "RUMUS 1": [
@@ -14,14 +14,14 @@
             "TPIA",
             "ANDI",
             "TRUK",
-            "TOSK"
+            "GRPM"
         ],
         "RUMUS 3": [
             "WGSH",
             "INPP",
-            "KEJU",
             "WIIM",
-            "BAPI"
+            "PKPK",
+            "KEJU"
         ],
         "RUMUS 4": [
             "IDEA",
@@ -40,9 +40,9 @@
         "RUMUS 6": [
             "RATU",
             "MARK",
+            "INPP",
             "CMNP",
-            "WIIM",
-            "INPP"
+            "WIIM"
         ],
         "RUMUS 7": [
             "RATU",
@@ -54,16 +54,16 @@
         "RUMUS 8": [
             "RATU",
             "IDEA",
-            "MARK",
             "VICI",
-            "WGSH"
+            "WGSH",
+            "EURO"
         ],
         "RUMUS 9": [
             "ADMF",
+            "NEST",
+            "PYFA",
             "ASDM",
-            "UNIC",
-            "DNET",
-            "NEST"
+            "CARS"
         ]
     }
 }
