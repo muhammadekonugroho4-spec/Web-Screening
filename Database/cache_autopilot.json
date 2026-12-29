@@ -1,38 +1,38 @@
 {
-    "stempel_data": "2026-12-28 15:58:01",
+    "stempel_data": "2026-12-29 15:18:02",
     "versi": "v5.2",
     "keranjang": {
         "RUMUS 1": [
-            "PCAR",
-            "PTRO",
-            "HADE",
             "POLA",
-            "SRTG"
+            "PTRO",
+            "SRTG",
+            "LPIN",
+            "GOLD"
         ],
         "RUMUS 2": [
-            "PKPK",
-            "HYGN",
-            "BUDI",
-            "MTMH",
-            "WINS"
+            "RATU",
+            "TRIS",
+            "GULA",
+            "ANDI",
+            "WIIM"
         ],
         "RUMUS 3": [
-            "PCAR",
             "HADE",
             "SRTG",
+            "CITY",
             "GOLD",
-            "CITY"
+            "WOMF"
         ],
         "RUMUS 4": [
-            "PCAR",
+            "POLA",
             "PTRO",
             "SRTG",
-            "GOLD",
-            "LPIN"
+            "LPIN",
+            "GOLD"
         ],
         "RUMUS 5": [
-            "SRTG",
             "POLA",
+            "SRTG",
             "TOWR",
             "PKPK",
             "TRUK"
@@ -40,30 +40,30 @@
         "RUMUS 6": [
             "SRTG",
             "LPIN",
-            "YOII",
-            "LMPI",
-            "MTLA"
+            "ESTA",
+            "KDSI",
+            "WOMF"
         ],
         "RUMUS 7": [
             "SRTG",
             "LPIN",
-            "LMPI",
             "GOTO",
+            "",
             ""
         ],
         "RUMUS 8": [
             "DOID",
-            "PCAR",
+            "POLA",
             "PTRO",
             "SRTG",
-            "GOLD"
+            "LPIN"
         ],
         "RUMUS 9": [
-            "ITMG",
-            "ENRG",
-            "ISAT",
-            "CTRA",
-            "VTNY"
+            "OILS",
+            "ULTJ",
+            "FLMC",
+            "VTNY",
+            "ISAT"
         ]
     }
 }
