@@ -1,5 +1,5 @@
 {
-    "stempel_data": "2026-12-30 15:58:01",
+    "stempel_data": "2026-12-31 15:18:00",
     "versi": "v5.2",
     "keranjang": {
         "RUMUS 1": [
@@ -10,18 +10,18 @@
             "GOLD"
         ],
         "RUMUS 2": [
-            "RATU",
             "TRIS",
-            "GULA",
+            "WIIM",
+            "RATU",
             "ANDI",
-            "WIIM"
+            "GULA"
         ],
         "RUMUS 3": [
             "SRTG",
             "GOLD",
-            "HADE",
             "CITY",
-            "WOMF"
+            "WOMF",
+            "HADE"
         ],
         "RUMUS 4": [
             "POLA",
@@ -61,9 +61,9 @@
         "RUMUS 9": [
             "BPII",
             "OILS",
-            "ULTJ",
-            "FLMC",
-            "RALS"
+            "RALS",
+            "CINT",
+            "ULTJ"
         ]
     }
 }
