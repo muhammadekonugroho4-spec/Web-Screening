@@ -1,5 +1,5 @@
 {
-    "stempel_data": "2027-01-01 15:18:00",
+    "stempel_data": "2027-01-01 15:58:01",
     "versi": "v5.2",
     "keranjang": {
         "RUMUS 1": [
@@ -17,11 +17,11 @@
             "RATU"
         ],
         "RUMUS 3": [
-            "HADE",
-            "CITY",
             "SRTG",
             "GOLD",
-            "WOMF"
+            "CITY",
+            "WOMF",
+            "BPII"
         ],
         "RUMUS 4": [
             "POLA",
@@ -55,8 +55,8 @@
             "DOID",
             "POLA",
             "PTRO",
-            "SRTG",
-            "LPIN"
+            "HADE",
+            "PCAR"
         ],
         "RUMUS 9": [
             "BPII",
